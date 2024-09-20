@@ -14,4 +14,8 @@ Exports CHAS views from Elmer to a stand-alone SQLite database. This allows the 
 
 ## 4. compile-rdi-for-download.R
 
-Exports the RDI related data to excel files, similar to the ACS versions.
+Exports the RDI related data by jurisdiction to excel workbooks, similar to the ACS versions.
+
+## census_data_profiles.py
+
+Exports profiles by jurisdiction to excel workbooks. Will need to create a copy of the profile notes script and save is as the latest year.
