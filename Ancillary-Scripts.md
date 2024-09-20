@@ -19,3 +19,7 @@ Exports the RDI related data by jurisdiction to excel workbooks, similar to the 
 ## census_data_profiles.py
 
 Exports profiles by jurisdiction to excel workbooks. Will need to create a copy of the profile notes script and save is as the latest year.
+
+## download_data_place.R
+
+Creates two files: census_data_by_place.csv & jurisdictions.csv'
