@@ -1,4 +1,4 @@
-# These scripts are to be run once, until a new dataset is updated
+# Pre-processing scripts to run once, until a new dataset is updated
 
 ## 1. convert-shps-to-rda.R
 
@@ -16,10 +16,10 @@ Exports CHAS views from Elmer to a stand-alone SQLite database. This allows the 
 
 Exports the RDI related data by jurisdiction to excel workbooks, similar to the ACS versions.
 
-## census_data_profiles.py
+## 5. census_data_profiles.py
 
 Exports profiles by jurisdiction to excel workbooks. Will need to create a copy of the profile notes script and save is as the latest year.
 
-## download_data_place.R
+## 6. download_data_place.R
 
 Creates two files: census_data_by_place.csv & jurisdictions.csv'
